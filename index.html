@@ -1120,26 +1120,34 @@
     */
     const galleryItems = {
       database: [
-        /*
-        Contoh format untuk screenshot yang sudah kamu unggah:
         {
-          image: "nama-screenshot-database.png",
-          title: "Hasil Query SQL",
-          description: "Penjelasan tentang query dan hasil yang terlihat pada gambar."
+          image: "database-dashboard-bi.webp",
+          title: "Dashboard Analitik Business Intelligence",
+          description: "Visualisasi data akademik melalui grafik peringkat prestasi, komposisi mahasiswa per program studi, perbandingan SKS, dan distribusi IPK. Screenshot ini mendokumentasikan hasil penyajian data dalam bentuk dashboard."
+        },
+        {
+          image: "database-predikat-nilai.webp",
+          title: "Query Predikat Nilai Mahasiswa",
+          description: "Query MariaDB menampilkan ID dan nama mahasiswa, nilai UTS, nilai UAS, rata-rata nilai, serta predikat yang dihitung menggunakan fungsi predikat_nilai()."
+        },
+        {
+          image: "database-index-explain.png",
+          title: "Penerapan Index dan EXPLAIN",
+          description: "Dokumentasi pembuatan index gabungan pada kolom NIM dan jurusan, lalu penggunaan EXPLAIN untuk melihat rencana eksekusi query dan index yang dipilih MariaDB."
+        },
+        {
+          image: "database-join-tables.png",
+          title: "Menggabungkan Tabel dengan JOIN",
+          description: "Contoh NATURAL JOIN dan LEFT JOIN untuk menampilkan nama karyawan, departemen, serta lokasi. Hasil LEFT JOIN juga memperlihatkan data karyawan yang belum memiliki pasangan departemen."
+        },
+        {
+          image: "database-rata-rata-ipk.png",
+          title: "Agregasi Data dengan AVG()",
+          description: "Query SELECT AVG(IPK) digunakan untuk menghitung nilai rata-rata IPK dari data mahasiswa pada database akademik."
         }
-        */
       ],
 
-      web: [
-        /*
-        Contoh format untuk screenshot yang sudah kamu unggah:
-        {
-          image: "nama-screenshot-website.png",
-          title: "Tampilan Halaman Website",
-          description: "Penjelasan fungsi halaman berdasarkan hasil project asli."
-        }
-        */
-      ]
+      web: []
     };
 
     function renderGallery(gridId, items, emptyTitle, emptyText) {

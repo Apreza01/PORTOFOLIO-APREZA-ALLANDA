@@ -340,7 +340,6 @@
     footer { border-top: 1px solid var(--line); padding: 24px 0 32px; color: var(--muted); font-size: .8rem; }
     .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 
-    /* Pop-up detail project */
     .modal {
       display: none;
       position: fixed;
@@ -396,7 +395,6 @@
     .modal-box li { margin: 5px 0; }
     .modal-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
-    /* Galeri: tetap di index.html yang sama */
     .gallery-page {
       display: none;
       min-height: 75vh;
@@ -442,6 +440,13 @@
     .gallery-caption h3 { margin: 0 0 8px; font-size: 1rem; }
     .gallery-caption p { margin: 0; color: var(--muted); font-size: .88rem; }
 
+    .gallery-item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0 18px 18px;
+    }
+
     .gallery-empty {
       grid-column: 1 / -1;
       padding: 35px 24px;
@@ -454,7 +459,6 @@
     .gallery-empty h3 { color: var(--text); }
     .gallery-empty p { max-width: 600px; margin: 0 auto; }
 
-    /* Tampilan gambar galeri dalam ukuran besar */
     .image-viewer {
       display: none;
       position: fixed;
@@ -531,7 +535,6 @@
   </div>
 
   <main id="mainContent">
-    <!-- HOME -->
     <header class="hero wrap" id="home">
       <div class="hero-copy">
         <div class="eyebrow">PORTOFOLIO APREZA ALLANDA</div>
@@ -571,7 +574,6 @@
       </div>
     </header>
 
-    <!-- ABOUT -->
     <section class="wrap" id="about">
       <div class="section-head">
         <div class="eyebrow">01 / About me</div>
@@ -620,7 +622,6 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
     <section class="wrap" id="skills">
       <div class="section-head">
         <div class="eyebrow">02 / Skills</div>
@@ -685,7 +686,6 @@
       </div>
 
       <div class="project-grid">
-        <!-- PROJECT 1 -->
         <article class="project-card">
           <div class="project-visual">
             <div class="project-symbol">⌘</div>
@@ -705,13 +705,12 @@
             <div class="project-actions">
               <button class="button small primary" data-project="portfolio">Lihat Detail ↗</button>
               <a class="button small"
-                 href="https://apreza01.github.io/PORTOFOLIO-APREZA-ALLANDA/"
+                 href="https://github.com/Apreza01/PORTOFOLIO-APREZA-PPLG-2"
                  target="_blank" rel="noopener noreferrer">Source Code ↗</a>
             </div>
           </div>
         </article>
 
-        <!-- PROJECT 2 -->
         <article class="project-card">
           <div class="project-visual">
             <div class="project-symbol">▤</div>
@@ -734,25 +733,27 @@
           </div>
         </article>
 
-        <!-- PROJECT 3 -->
+        <!-- GALERI WEBSITE CAMPURAN -->
         <article class="project-card">
           <div class="project-visual">
             <div class="project-symbol">&lt;/&gt;</div>
           </div>
           <div class="project-body">
-            <div class="project-type">WEB APPLICATION</div>
-            <h3>Fresh Drink UMKM</h3>
+            <div class="project-type">WEB DEVELOPMENT</div>
+            <h3>Website Projects</h3>
             <p>
-              Project website UMKM minuman yang dikembangkan sebagai latihan
-              memahami aplikasi web dan pengelolaan data produk.
+              Kumpulan website dan aplikasi web yang dibuat selama proses belajar.
+              Setiap karya dapat menampilkan screenshot, link demo, dan source code
+              sesuai ketersediaan masing-masing project.
             </p>
             <div class="tag-list">
-              <span class="tag">Web Development</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
               <span class="tag">PHP</span>
               <span class="tag">MySQL</span>
             </div>
             <div class="project-actions">
-              <button class="button small primary" data-project="freshdrink">Lihat Detail ↗</button>
+              <button class="button small primary" data-project="websites">Lihat Galeri ↗</button>
             </div>
           </div>
         </article>
@@ -788,9 +789,11 @@
             <div class="meta">PENGALAMAN KERJA</div>
             <h3>Sales & Customer Relations</h3>
             <p>PT Home Credit Indonesia — Mengembangkan komunikasi, pelayanan pelanggan, pemahaman kebutuhan konsumen, dan kerja dengan target.</p>
+
             <h3>Marketing Administration</h3>
             <p>PT Aneka Sistem Informasi — Mendukung kegiatan pemasaran melalui komunikasi bisnis, pengelolaan data, dan administrasi yang terorganisir.</p>
-             <h3>Service Data & Validation</h3>
+
+            <h3>Service Data & Validation</h3>
             <p>PT Telkom Indonesia — Melakukan validasi data layanan, pembaruan informasi teknis, serta pengelolaan dokumentasi menggunakan sistem internal.</p>
           </div>
 
@@ -854,7 +857,7 @@
     </section>
   </main>
 
-  <!-- GALERI DATABASE: masih satu halaman index.html -->
+  <!-- GALERI DATABASE -->
   <section class="gallery-page" id="databaseGallery">
     <div class="wrap">
       <div class="gallery-top">
@@ -868,42 +871,26 @@
         <button class="button" onclick="backToPortfolio()">← Kembali ke Selected Work</button>
       </div>
 
-      <div class="gallery-grid" id="databaseGalleryGrid">
-        <div class="gallery-empty">
-          <h3>Dokumentasi Database</h3>
-          <p>
-            Screenshot asli struktur tabel, query SQL, hasil eksekusi,
-            atau rancangan basis data akan ditampilkan di sini setelah ditambahkan.
-          </p>
-        </div>
-      </div>
+      <div class="gallery-grid" id="databaseGalleryGrid"></div>
     </div>
   </section>
 
-  <!-- GALERI WEB APPLICATION: masih satu halaman index.html -->
+  <!-- GALERI WEBSITE: SCREENSHOT DAN LINK OPSIONAL -->
   <section class="gallery-page" id="webGallery">
     <div class="wrap">
       <div class="gallery-top">
         <div>
-          <div class="eyebrow">PROJECT / WEB APPLICATION</div>
-          <h2>Web Application</h2>
+          <div class="eyebrow">PROJECT / WEB DEVELOPMENT</div>
+          <h2>Website Projects</h2>
           <p class="section-intro">
-            Dokumentasi website dan karya yang telah dikembangkan,
-            dengan penjelasan berdasarkan hasil pengerjaan.
+            Kumpulan website yang saya buat. Sebagian karya dapat dilihat melalui
+            screenshot, sementara project yang tersedia secara online memiliki link demo.
           </p>
         </div>
         <button class="button" onclick="backToPortfolio()">← Kembali ke Selected Work</button>
       </div>
 
-      <div class="gallery-grid" id="webGalleryGrid">
-        <div class="gallery-empty">
-          <h3>Dokumentasi Web Application</h3>
-          <p>
-            Screenshot asli tampilan website dan fitur yang sudah dibuat
-            akan ditampilkan di sini setelah ditambahkan.
-          </p>
-        </div>
-      </div>
+      <div class="gallery-grid" id="webGalleryGrid"></div>
     </div>
   </section>
 
@@ -944,9 +931,9 @@
 
   <script>
     /*
-      DETAIL PROJECT
-      Tombol "action" akan membuka galeri internal.
-      Galeri tetap berada di index.html yang sama.
+      PENGATURAN PROJECT
+      Link website dan source code bersifat opsional.
+      Kosongkan URL jika project tidak memiliki link publik.
     */
     const projects = {
       portfolio: {
@@ -966,12 +953,12 @@
         links: [
           {
             label: "Lihat Website ↗",
-            url: "https://apreza01.github.io/PORTOFOLIO-APREZA-ALLANDA/",
+            url: "https://apreza01.github.io/PORTOFOLIO-APREZA-PPLG-2/",
             primary: true
           },
           {
             label: "Lihat Source Code ↗",
-            url: "https://apreza01.github.io/PORTOFOLIO-APREZA-ALLANDA/",
+            url: "https://github.com/Apreza01/PORTOFOLIO-APREZA-PPLG-2",
             primary: false
           }
         ]
@@ -993,30 +980,30 @@
         tags: ["SQL", "MySQL", "MariaDB"],
         links: [
           {
-            label: "Lihat Galeri Project ↗",
+            label: "Lihat Galeri Database ↗",
             action: "databaseGallery",
             primary: true
           }
         ]
       },
 
-      freshdrink: {
-        type: "WEB APPLICATION",
-        title: "Fresh Drink UMKM",
+      websites: {
+        type: "WEB DEVELOPMENT",
+        title: "Website Projects",
         description:
-          "Project website UMKM minuman yang dikerjakan sebagai bagian dari pembelajaran aplikasi web dan pengelolaan data produk.",
+          "Kumpulan website dan aplikasi web yang dikembangkan selama proses belajar. Setiap project memiliki dokumentasi dan tautan sesuai ketersediaannya.",
         goal:
-          "Mempelajari penerapan teknologi web untuk mendukung kebutuhan usaha kecil melalui aplikasi dan pengelolaan data.",
+          "Menampilkan hasil pengerjaan website dalam bentuk screenshot, demo online, atau repository source code jika tersedia.",
         learning: [
-          "Mempelajari alur kerja aplikasi web.",
-          "Mempelajari hubungan antara aplikasi dan basis data.",
-          "Memahami pengelolaan data produk.",
-          "Menguji dan memperbaiki masalah selama pengembangan."
+          "Menerapkan struktur dan tampilan halaman web.",
+          "Mendokumentasikan hasil pengerjaan melalui screenshot.",
+          "Menghubungkan project dengan demo online jika tersedia.",
+          "Menampilkan source code apabila repository publik tersedia."
         ],
-        tags: ["Web Development", "PHP", "MySQL"],
+        tags: ["HTML", "CSS", "PHP", "MySQL", "Web Development"],
         links: [
           {
-            label: "Lihat Hasil Project ↗",
+            label: "Lihat Galeri Website ↗",
             action: "webGallery",
             primary: true
           }
@@ -1114,31 +1101,41 @@
     });
 
     /*
-      GALERI
-      Tambahkan dokumentasi asli melalui array galleryItems di bawah.
-      Gunakan nama file gambar yang benar-benar sudah diunggah ke GitHub.
+      TAMBAH PROJECT WEBSITE DI SINI.
+
+      image:
+        Nama file screenshot yang sudah diunggah ke repository.
+
+      website:
+        URL demo online. Hapus baris ini atau gunakan "" jika tidak ada.
+
+      sourceCode:
+        URL repository publik. Hapus baris ini atau gunakan "" jika tidak ada.
+
+      Tidak semua project harus memiliki website atau sourceCode.
+      Tombol hanya ditampilkan jika URL diisi.
     */
     const galleryItems = {
       database: [
         {
           image: "database-dashboard-bi.webp",
           title: "Dashboard Analitik Business Intelligence",
-          description: "Visualisasi data akademik melalui grafik peringkat prestasi, komposisi mahasiswa per program studi, perbandingan SKS, dan distribusi IPK. Screenshot ini mendokumentasikan hasil penyajian data dalam bentuk dashboard."
+          description: "Visualisasi data akademik melalui grafik peringkat prestasi, komposisi mahasiswa per program studi, perbandingan SKS, dan distribusi IPK."
         },
         {
           image: "database-predikat-nilai.webp",
           title: "Query Predikat Nilai Mahasiswa",
-          description: "Query MariaDB menampilkan ID dan nama mahasiswa, nilai UTS, nilai UAS, rata-rata nilai, serta predikat yang dihitung menggunakan fungsi predikat_nilai()."
+          description: "Query MariaDB menampilkan data mahasiswa, nilai UTS dan UAS, rata-rata nilai, serta predikat yang dihitung menggunakan fungsi predikat_nilai()."
         },
         {
           image: "database-index-explain.png",
           title: "Penerapan Index dan EXPLAIN",
-          description: "Dokumentasi pembuatan index gabungan pada kolom NIM dan jurusan, lalu penggunaan EXPLAIN untuk melihat rencana eksekusi query dan index yang dipilih MariaDB."
+          description: "Dokumentasi pembuatan index gabungan pada kolom NIM dan jurusan, lalu penggunaan EXPLAIN untuk melihat rencana eksekusi query."
         },
         {
           image: "database-join-tables.png",
           title: "Menggabungkan Tabel dengan JOIN",
-          description: "Contoh NATURAL JOIN dan LEFT JOIN untuk menampilkan nama karyawan, departemen, serta lokasi. Hasil LEFT JOIN juga memperlihatkan data karyawan yang belum memiliki pasangan departemen."
+          description: "Contoh NATURAL JOIN dan LEFT JOIN untuk menampilkan relasi data karyawan dan departemen."
         },
         {
           image: "database-rata-rata-ipk.png",
@@ -1148,11 +1145,56 @@
         {
           image: "database-fresh-drink-menus.webp",
           title: "Tabel Menu pada Database Fresh Drink",
-          description: "Dokumentasi tabel menus pada database db_fresh_drink melalui phpMyAdmin. Tabel ini menyimpan data menu seperti kode, nama produk, kategori, harga, varian, deskripsi, ketersediaan, dan waktu pembuatan data."
+          description: "Dokumentasi tabel menus pada database Fresh Drink melalui phpMyAdmin."
         }
       ],
 
-      web: []
+      web: [
+        {
+          title: "Fresh Drink UMKM",
+          image: "freshdrink-homepage.png",
+          description: "Website UMKM minuman yang dibuat sebagai project pembelajaran aplikasi web dan pengelolaan data produk.",
+          website: "https://freshdrink-umkm.infinityfreeapp.com/",
+          sourceCode: ""
+        }
+
+        /*
+          CONTOH MENAMBAHKAN PROJECT SCREENSHOT SAJA:
+
+          ,
+          {
+            title: "Website Project Lain",
+            image: "website-project-lain.png",
+            description: "Dokumentasi tampilan website.",
+            website: "",
+            sourceCode: ""
+          }
+
+          CONTOH SCREENSHOT + LINK WEBSITE:
+
+          ,
+          {
+            title: "Website Project Online",
+            image: "website-online.png",
+            description: "Website yang dapat dicoba secara langsung.",
+            website: "https://alamat-website-kamu.com",
+            sourceCode: ""
+          }
+
+          CONTOH SCREENSHOT + WEBSITE + SOURCE CODE:
+
+          ,
+          {
+            title: "Website dengan Repository",
+            image: "website-github.png",
+            description: "Website beserta repository source code.",
+            website: "https://alamat-website-kamu.com",
+            sourceCode: "https://github.com/username/repository"
+          }
+
+          Ganti contoh di atas dengan informasi dan file project kamu sendiri.
+        */
+      ]
     };
 
     function renderGallery(gridId, items, emptyTitle, emptyText) {
@@ -1201,11 +1243,64 @@
 
         caption.append(title, description);
         card.append(img, caption);
+
+        const actions = document.createElement("div");
+        actions.className = "gallery-item-actions";
+
+        if (item.website && item.website.trim()) {
+          const websiteLink = document.createElement("a");
+          websiteLink.className = "button small primary";
+          websiteLink.href = item.website;
+          websiteLink.target = "_blank";
+          websiteLink.rel = "noopener noreferrer";
+          websiteLink.textContent = "Visit Website ↗";
+          actions.appendChild(websiteLink);
+        }
+
+        if (item.sourceCode && item.sourceCode.trim()) {
+          const sourceLink = document.createElement("a");
+          sourceLink.className = "button small";
+          sourceLink.href = item.sourceCode;
+          sourceLink.target = "_blank";
+          sourceLink.rel = "noopener noreferrer";
+          sourceLink.textContent = "Source Code ↗";
+          actions.appendChild(sourceLink);
+        }
+
+        if (actions.children.length > 0) {
+          card.appendChild(actions);
+        }
+
         grid.appendChild(card);
       });
     }
 
+    function renderDatabaseGallery() {
+      renderGallery(
+        "databaseGalleryGrid",
+        galleryItems.database,
+        "Dokumentasi Database",
+        "Tambahkan screenshot asli database ke repository dan daftarkan nama file gambarnya di galleryItems.database."
+      );
+    }
+
+    function renderWebGallery() {
+      renderGallery(
+        "webGalleryGrid",
+        galleryItems.web,
+        "Dokumentasi Website",
+        "Tambahkan screenshot website ke repository dan daftarkan project di galleryItems.web. Link demo dan source code bersifat opsional."
+      );
+    }
+
     function showGallery(galleryId) {
+      const gallery = document.getElementById(galleryId);
+
+      if (!gallery) {
+        backToPortfolio(false);
+        return;
+      }
+
       mainContent.style.display = "none";
       footer.style.display = "none";
 
@@ -1213,31 +1308,10 @@
         page.classList.remove("active");
       });
 
-      const gallery = document.getElementById(galleryId);
-      if (!gallery) {
-        backToPortfolio(false);
-        return;
-      }
-
       gallery.classList.add("active");
 
-      if (galleryId === "databaseGallery") {
-        renderGallery(
-          "databaseGalleryGrid",
-          galleryItems.database,
-          "Dokumentasi Database",
-          "Screenshot asli struktur tabel, query SQL, hasil eksekusi, atau rancangan basis data akan ditampilkan di sini setelah ditambahkan."
-        );
-      }
-
-      if (galleryId === "webGallery") {
-        renderGallery(
-          "webGalleryGrid",
-          galleryItems.web,
-          "Dokumentasi Web Application",
-          "Screenshot asli tampilan website dan fitur yang sudah dibuat akan ditampilkan di sini setelah ditambahkan."
-        );
-      }
+      if (galleryId === "databaseGallery") renderDatabaseGallery();
+      if (galleryId === "webGallery") renderWebGallery();
 
       history.pushState({ gallery: galleryId }, "", "#" + galleryId);
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1258,6 +1332,20 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function showGalleryFromHistory(galleryId) {
+      mainContent.style.display = "none";
+      footer.style.display = "none";
+
+      galleryPages.forEach(function (page) {
+        page.classList.toggle("active", page.id === galleryId);
+      });
+
+      if (galleryId === "databaseGallery") renderDatabaseGallery();
+      if (galleryId === "webGallery") renderWebGallery();
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
     window.addEventListener("popstate", function () {
       const hash = location.hash;
 
@@ -1269,33 +1357,6 @@
         backToPortfolio(false);
       }
     });
-
-    function showGalleryFromHistory(galleryId) {
-      mainContent.style.display = "none";
-      footer.style.display = "none";
-
-      galleryPages.forEach(function (page) {
-        page.classList.toggle("active", page.id === galleryId);
-      });
-
-      if (galleryId === "databaseGallery") {
-        renderGallery(
-          "databaseGalleryGrid",
-          galleryItems.database,
-          "Dokumentasi Database",
-          "Screenshot dan penjelasan project database akan ditampilkan di sini."
-        );
-      } else {
-        renderGallery(
-          "webGalleryGrid",
-          galleryItems.web,
-          "Dokumentasi Web Application",
-          "Screenshot dan penjelasan hasil website akan ditampilkan di sini."
-        );
-      }
-
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
 
     function openImage(src, alt) {
       const viewer = document.getElementById("imageViewer");
@@ -1328,6 +1389,13 @@
     });
 
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Tampilkan galeri jika halaman dibuka melalui URL galeri.
+    if (location.hash === "#databaseGallery") {
+      showGalleryFromHistory("databaseGallery");
+    } else if (location.hash === "#webGallery") {
+      showGalleryFromHistory("webGallery");
+    }
   </script>
 </body>
 </html>
